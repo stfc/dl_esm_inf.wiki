@@ -8,3 +8,8 @@ Before a pull request can be merged to master it must pass a code review. The ru
    2. Well commented
    3. As easy to understand as possible
    4. Documented using Doxygen markup
+   5. Conforms to [coding standards](CodingStandards)
+
+Once we have documentation then this will also need to be checked. Similarly, once we have example apps then these
+will need to be checked (maybe run with valgrind?).
+
