@@ -2,7 +2,7 @@
 
 Before a pull request can be merged to master it must pass a code review. The rules for a code review are as follows:
 
-1. Branch must compile without compiler warnings
+1. Branch must compile (with and without MPI) without compiler warnings
 2. Reviewer must examine the code changes (using the 'diff' tab on the PR) and check that any new code is:
    1. Correct
    2. Well commented
