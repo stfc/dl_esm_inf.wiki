@@ -9,7 +9,8 @@ Before a pull request can be merged to master it must pass a code review. The ru
    3. As easy to understand as possible
    4. Documented using Doxygen markup
    5. Conforms to [coding standards](CodingStandards)
+3. Any new files must contain up-to-copyright and license text.
+4. Check that the example mini-app (finite_difference/example) compiles (both serial and parallel) and is valgrind-clean when run.
 
-Once we have documentation then this will also need to be checked. Similarly, once we have example apps then these
-will need to be checked (maybe run with valgrind?).
+Once we have documentation then this will also need to be checked.
 
