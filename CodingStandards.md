@@ -13,3 +13,4 @@ The aim of these coding standards is to produce a uniform code base that is easy
 3. Each level of indentation should use three spaces.
 4. Continuation lines should be indented 'sensibly' - e.g. to line up routine arguments.
 5. Operators should be surrounded by single spaces.
+6. Lines should be no longer than 80 characters (but expressions may be continued on multiple lines).
